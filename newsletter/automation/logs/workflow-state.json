@@ -1,19 +1,19 @@
 {
   "currentRun": {
-    "id": "run-1796173941035",
+    "id": "run-1796174169763",
     "edition": 1,
-    "date": "2026-12-02T01:12:21.035Z",
+    "date": "2026-12-02T01:16:09.763Z",
     "status": "initialized",
     "phases": {
       "research": {
         "status": "completed",
-        "startedAt": "2026-12-02T01:12:21.041Z",
-        "completedAt": "2026-12-02T01:12:22.015Z"
+        "startedAt": "2026-12-02T01:16:09.767Z",
+        "completedAt": "2026-12-02T01:16:11.053Z"
       },
       "draft": {
         "status": "completed",
-        "startedAt": "2026-12-02T01:12:22.082Z",
-        "completedAt": "2026-12-02T01:12:22.208Z"
+        "startedAt": "2026-12-02T01:16:27.486Z",
+        "completedAt": "2026-12-02T01:16:27.495Z"
       },
       "review": {
         "status": "pending",
@@ -104,7 +104,7 @@
         "type": "free",
         "edition": 1,
         "date": "2026-12-02",
-        "subject": "Physical AI, nuovi funding e trend robotics | Ed. #1",
+        "subject": "La settimana in robotica — Edizione #1",
         "preheader": "3 nuovi round di funding, trend AI e opportunità di investimento",
         "headline": {
           "title": "Top 10 robotics stories of November 2026",
