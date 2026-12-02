@@ -1,19 +1,19 @@
 {
   "currentRun": {
-    "id": "run-1795539543490",
+    "id": "run-1796173941035",
     "edition": 1,
-    "date": "2026-11-24T16:59:03.490Z",
+    "date": "2026-12-02T01:12:21.035Z",
     "status": "initialized",
     "phases": {
       "research": {
         "status": "completed",
-        "startedAt": "2026-11-24T16:59:03.495Z",
-        "completedAt": "2026-11-24T16:59:04.519Z"
+        "startedAt": "2026-12-02T01:12:21.041Z",
+        "completedAt": "2026-12-02T01:12:22.015Z"
       },
       "draft": {
         "status": "completed",
-        "startedAt": "2026-11-24T16:59:18.321Z",
-        "completedAt": "2026-11-24T16:59:18.334Z"
+        "startedAt": "2026-12-02T01:12:22.082Z",
+        "completedAt": "2026-12-02T01:12:22.208Z"
       },
       "review": {
         "status": "pending",
@@ -30,64 +30,54 @@
     "data": {
       "researchResults": [
         {
-          "title": "Special Report: Engineering Focus on Motion Control",
-          "link": "https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/",
-          "description": "<p>The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI.</p>\n<p>The post <a href=\"https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/\">Special Report: Engineering Focus on Motion Control</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Mon, 23 Nov 2026 15:16:26 +0000",
+          "title": "Top 10 robotics stories of November 2026",
+          "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
+          "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Tue, 01 Dec 2026 19:59:21 +0000",
           "source": "www.therobotreport.com",
           "type": "rss",
           "relevanceScore": 13,
-          "category": "industry"
-        },
-        {
-          "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-          "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/",
-          "description": "<p>SoftBank has completed its acquisition of the Robotics and AI Institute from Hyundai Motor Group, expanding its robotics portfolio as the research organization looks to fill 24 open positions in Massachusetts and Switzerland.</p>\n<p>The post <a href=\"https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/\">SoftBank acquires Marc Raibert&#8217;s Robotics and AI Institute</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Tue, 24 Nov 2026 14:48:57 +0000",
-          "source": "www.therobotreport.com",
-          "type": "rss",
-          "relevanceScore": 12,
           "category": "market"
         },
         {
-          "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-          "link": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/",
-          "description": "<p>John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/\">How does Orchard AI fit into John Deere&#8217;s technology portfolio?</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Mon, 23 Nov 2026 20:29:55 +0000",
+          "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+          "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
+          "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/\">MassRobotics, AWS, NVIDIA seeking physical AI startups</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Mon, 30 Nov 2026 21:27:48 +0000",
           "source": "www.therobotreport.com",
           "type": "rss",
-          "relevanceScore": 8,
-          "category": "industry"
-        },
-        {
-          "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-          "link": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/",
-          "description": "<p>The NVIDIA board reversed its decision following discussions with Huang and senior U.S. government officials, amid growing pressure from the White House, investors and technology executives.</p>\n<p>The post <a href=\"https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/\">NVIDIA reinstates Jensen Huang after 11-day absence</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Mon, 23 Nov 2026 14:20:46 +0000",
-          "source": "www.therobotreport.com",
-          "type": "rss",
-          "relevanceScore": 7,
+          "relevanceScore": 12,
           "category": "funding"
         },
         {
-          "title": "The manufacturing data gap holding back physical AI",
-          "link": "https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/",
-          "description": "<p>Manufacturers looking to deploy autonomous robots must close gaps in industrial data collection, interoperability, and quality feedback to enable reliable decision-making and improve production efficiency.</p>\n<p>The post <a href=\"https://www.therobotreport.com/the-manufacturing-data-gap-holding-back-physical-ai/\">The manufacturing data gap holding back physical AI</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Sat, 21 Nov 2026 22:25:35 +0000",
+          "title": "How Generative Bionics built a humanoid robot in six months",
+          "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
+          "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative Bionics built a humanoid robot in six months</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Tue, 01 Dec 2026 05:34:29 +0000",
           "source": "www.therobotreport.com",
           "type": "rss",
-          "relevanceScore": 5,
+          "relevanceScore": 11,
           "category": "industry"
         },
         {
-          "title": "A more tailored Google Search that’s uniquely yours",
-          "link": "https://blog.google/products-and-platforms/products/search/google-search-personal-intelligence-apps/",
-          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Blog_pContext_Drive_1118.max-600x600.format-webp.webp\">Get more helpful Search responses by securely opting in to connect Google Wallet, Drive, and the Gemini app to Personal Intelligence in AI Mode.",
-          "pubDate": "Mon, 23 Nov 2026 17:00:00 +0000",
-          "source": "blog.google",
+          "title": "China imposes export controls on robotics",
+          "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
+          "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-imposes-export-controls-on-robotics/\">China imposes export controls on robotics</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Mon, 30 Nov 2026 21:04:29 +0000",
+          "source": "www.therobotreport.com",
           "type": "rss",
-          "relevanceScore": 5,
-          "category": "industry"
+          "relevanceScore": 10,
+          "category": "product"
+        },
+        {
+          "title": "Proception takes hands-first approach with Pro-1 robot",
+          "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
+          "description": "<p>Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.</p>\n<p>The post <a href=\"https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/\">Proception takes hands-first approach with Pro-1 robot</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Tue, 01 Dec 2026 17:08:29 +0000",
+          "source": "www.therobotreport.com",
+          "type": "rss",
+          "relevanceScore": 6,
+          "category": "funding"
         },
         {
           "title": "NVIDIA's CEO Projects $1 Trillion in AI Chip Sales as New Computing Era Begins",
@@ -100,44 +90,44 @@
           "category": "funding"
         },
         {
-          "title": "How Gemini is changing the game for Golden State's organization and fans.",
-          "link": "https://blog.google/products-and-platforms/products/gemini/gemini-golden-state/",
-          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Google_Gemini_1.max-600x600.format-webp.webp\">Google Gemini partners with Golden State to power fan experiences and business operations for the Warriors, Valkyries, and Chase Center. See the news.",
-          "pubDate": "Tue, 24 Nov 2026 16:00:00 +0000",
+          "title": "We're rolling out a new model training control for Search Services History.",
+          "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
+          "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
           "source": "blog.google",
           "type": "rss",
-          "relevanceScore": 3,
+          "relevanceScore": 4,
           "category": "product"
         }
       ],
       "draftContent": {
         "type": "free",
         "edition": 1,
-        "date": "2026-11-24",
-        "subject": "🤖 Weekly Robotics: 🚀 Nuovi prodotti",
-        "preheader": "2 nuovi round di funding, trend AI e opportunità di investimento",
+        "date": "2026-12-02",
+        "subject": "Physical AI, nuovi funding e trend robotics | Ed. #1",
+        "preheader": "3 nuovi round di funding, trend AI e opportunità di investimento",
         "headline": {
-          "title": "Special Report: Engineering Focus on Motion Control",
-          "description": "<p>The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI.</p>\n<p>The post <a href=\"https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/\">Special Report: Engineering..."
+          "title": "Top 10 robotics stories of November 2026",
+          "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.ther..."
         },
         "news": [
           {
-            "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-            "description": "<p>SoftBank has completed its acquisition of the Robotics and AI Institute from Hyundai Motor Group, expanding its robotics portfolio as the research organization looks to fill 24 open positions in Massachusetts and Switzerland.</p>\n<p>The post <a hr...",
-            "category": "market",
-            "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/"
-          },
-          {
-            "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-            "description": "<p>John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/\">Ho...",
-            "category": "industry",
-            "link": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/"
-          },
-          {
-            "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-            "description": "<p>The NVIDIA board reversed its decision following discussions with Huang and senior U.S. government officials, amid growing pressure from the White House, investors and technology executives.</p>\n<p>The post <a href=\"https://www.therobotreport.com/...",
+            "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+            "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotrepo...",
             "category": "funding",
-            "link": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"
+            "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
+          },
+          {
+            "title": "How Generative Bionics built a humanoid robot in six months",
+            "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative...",
+            "category": "industry",
+            "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"
+          },
+          {
+            "title": "China imposes export controls on robotics",
+            "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-impose...",
+            "category": "product",
+            "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
           }
         ],
         "stat": {
