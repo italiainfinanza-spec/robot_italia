@@ -1,34 +1,34 @@
 {
   "status": "ready",
   "edition": 1,
-  "runId": "run-1795539454687",
-  "subject": "La settimana in robotica — Edizione #1",
-  "preheader": "2 nuovi round di funding, trend AI e opportunità di investimento",
+  "runId": "run-1796173941035",
+  "subject": "Physical AI, nuovi funding e trend robotics | Ed. #1",
+  "preheader": "3 nuovi round di funding, trend AI e opportunità di investimento",
   "headline": {
-    "title": "Special Report: Engineering Focus on Motion Control",
-    "description": "<p>The Robot Report looks at recent advances in automation for manufacturing, from improvements in technologies and use cases to the potential of humanoids and AI.</p>\n<p>The post <a href=\"https://www.therobotreport.com/special-report-engineering-focus-on-motion-control/\">Special Report: Engineering..."
+    "title": "Top 10 robotics stories of November 2026",
+    "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.ther..."
   },
   "news": [
     {
-      "title": "SoftBank acquires Marc Raibert’s Robotics and AI Institute",
-      "description": "<p>SoftBank has completed its acquisition of the Robotics and AI Institute from Hyundai Motor Group, expanding its robotics portfolio as the research organization looks to fill 24 open positions in Massachusetts and Switzerland.</p>\n<p>The post <a hr...",
-      "category": "market",
-      "link": "https://www.therobotreport.com/softbank-acquires-marc-raiberts-robotics-and-ai-institute/"
-    },
-    {
-      "title": "How does Orchard AI fit into John Deere’s technology portfolio?",
-      "description": "<p>John Deere said the deal strengthens its ability to help growers make more informed decisions throughout the growing season.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/\">Ho...",
-      "category": "industry",
-      "link": "https://www.therobotreport.com/how-does-orchard-ai-fit-into-john-deeres-technology-portfolio/"
-    },
-    {
-      "title": "NVIDIA reinstates Jensen Huang after 11-day absence",
-      "description": "<p>The NVIDIA board reversed its decision following discussions with Huang and senior U.S. government officials, amid growing pressure from the White House, investors and technology executives.</p>\n<p>The post <a href=\"https://www.therobotreport.com/...",
+      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
+      "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotrepo...",
       "category": "funding",
-      "link": "https://www.therobotreport.com/nvidia-reinstates-jensen-huang-after-11-day-absence/"
+      "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
+    },
+    {
+      "title": "How Generative Bionics built a humanoid robot in six months",
+      "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative...",
+      "category": "industry",
+      "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"
+    },
+    {
+      "title": "China imposes export controls on robotics",
+      "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-impose...",
+      "category": "product",
+      "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
     }
   ],
   "type": "free",
-  "generatedAt": "2026-11-24T16:57:38.153Z",
+  "generatedAt": "2026-12-02T01:12:23.587Z",
   "html": "<!-- Template not found -->"
 }
