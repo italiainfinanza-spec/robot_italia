@@ -1,19 +1,19 @@
 {
   "currentRun": {
-    "id": "run-1796751578605",
+    "id": "run-1796751707511",
     "edition": 1,
-    "date": "2026-12-08T17:39:38.606Z",
+    "date": "2026-12-08T17:41:47.511Z",
     "status": "initialized",
     "phases": {
       "research": {
         "status": "completed",
-        "startedAt": "2026-12-08T17:39:38.609Z",
-        "completedAt": "2026-12-08T17:39:39.336Z"
+        "startedAt": "2026-12-08T17:41:47.515Z",
+        "completedAt": "2026-12-08T17:41:48.858Z"
       },
       "draft": {
         "status": "completed",
-        "startedAt": "2026-12-08T17:39:39.381Z",
-        "completedAt": "2026-12-08T17:39:39.566Z"
+        "startedAt": "2026-12-08T17:42:12.407Z",
+        "completedAt": "2026-12-08T17:42:12.413Z"
       },
       "review": {
         "status": "pending",
