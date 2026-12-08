@@ -1,34 +1,34 @@
 {
   "status": "ready",
   "edition": 1,
-  "runId": "run-1796173941035",
-  "subject": "Physical AI, nuovi funding e trend robotics | Ed. #1",
-  "preheader": "3 nuovi round di funding, trend AI e opportunità di investimento",
+  "runId": "run-1796751578605",
+  "subject": "🤖 Weekly Robotics: 💰 Nuovi investimenti",
+  "preheader": "2 nuovi round di funding, trend AI e opportunità di investimento",
   "headline": {
-    "title": "Top 10 robotics stories of November 2026",
-    "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.ther..."
+    "title": "AMD acquires robotics simulation developer Robotec.ai",
+    "description": "<p>The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.</p>\n<p>The post <a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">AMD acquires robotics simulation developer Robotec.ai</a> appeared first on <a href=\"https://..."
   },
   "news": [
     {
-      "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-      "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotrepo...",
-      "category": "funding",
-      "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
-    },
-    {
-      "title": "How Generative Bionics built a humanoid robot in six months",
-      "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative...",
+      "title": "Inside Motional’s road to driverless robotaxis with Uber",
+      "description": "<p>Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.</p>\n<p>The post <a href=\"https://www.therobotreport.com/inside-motionals-r...",
       "category": "industry",
-      "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"
+      "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"
     },
     {
-      "title": "China imposes export controls on robotics",
-      "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-impose...",
-      "category": "product",
-      "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+      "title": "Put the right intelligence in the right place",
+      "description": "<p>This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution.</p>\n<p>The post <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">Put the ri...",
+      "category": "industry",
+      "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/"
+    },
+    {
+      "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+      "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose perf...",
+      "category": "industry",
+      "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
     }
   ],
   "type": "free",
-  "generatedAt": "2026-12-02T01:12:23.587Z",
+  "generatedAt": "2026-12-08T17:39:41.403Z",
   "html": "<!-- Template not found -->"
 }
