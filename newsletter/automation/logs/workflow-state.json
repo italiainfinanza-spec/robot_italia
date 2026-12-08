@@ -1,19 +1,19 @@
 {
   "currentRun": {
-    "id": "run-1796174169763",
+    "id": "run-1796751578605",
     "edition": 1,
-    "date": "2026-12-02T01:16:09.763Z",
+    "date": "2026-12-08T17:39:38.606Z",
     "status": "initialized",
     "phases": {
       "research": {
         "status": "completed",
-        "startedAt": "2026-12-02T01:16:09.767Z",
-        "completedAt": "2026-12-02T01:16:11.053Z"
+        "startedAt": "2026-12-08T17:39:38.609Z",
+        "completedAt": "2026-12-08T17:39:39.336Z"
       },
       "draft": {
         "status": "completed",
-        "startedAt": "2026-12-02T01:16:27.486Z",
-        "completedAt": "2026-12-02T01:16:27.495Z"
+        "startedAt": "2026-12-08T17:39:39.381Z",
+        "completedAt": "2026-12-08T17:39:39.566Z"
       },
       "review": {
         "status": "pending",
@@ -30,54 +30,54 @@
     "data": {
       "researchResults": [
         {
-          "title": "Top 10 robotics stories of November 2026",
-          "link": "https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/",
-          "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Tue, 01 Dec 2026 19:59:21 +0000",
-          "source": "www.therobotreport.com",
-          "type": "rss",
-          "relevanceScore": 13,
-          "category": "market"
-        },
-        {
-          "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-          "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/",
-          "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/\">MassRobotics, AWS, NVIDIA seeking physical AI startups</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Mon, 30 Nov 2026 21:27:48 +0000",
-          "source": "www.therobotreport.com",
-          "type": "rss",
-          "relevanceScore": 12,
-          "category": "funding"
-        },
-        {
-          "title": "How Generative Bionics built a humanoid robot in six months",
-          "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/",
-          "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative Bionics built a humanoid robot in six months</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Tue, 01 Dec 2026 05:34:29 +0000",
+          "title": "AMD acquires robotics simulation developer Robotec.ai",
+          "link": "https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/",
+          "description": "<p>The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.</p>\n<p>The post <a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">AMD acquires robotics simulation developer Robotec.ai</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Mon, 07 Dec 2026 22:08:42 +0000",
           "source": "www.therobotreport.com",
           "type": "rss",
           "relevanceScore": 11,
+          "category": "funding"
+        },
+        {
+          "title": "Inside Motional’s road to driverless robotaxis with Uber",
+          "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/",
+          "description": "<p>Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.</p>\n<p>The post <a href=\"https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/\">Inside Motional’s road to driverless robotaxis with Uber</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Mon, 07 Dec 2026 18:53:47 +0000",
+          "source": "www.therobotreport.com",
+          "type": "rss",
+          "relevanceScore": 8,
           "category": "industry"
         },
         {
-          "title": "China imposes export controls on robotics",
-          "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/",
-          "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-imposes-export-controls-on-robotics/\">China imposes export controls on robotics</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Mon, 30 Nov 2026 21:04:29 +0000",
+          "title": "Put the right intelligence in the right place",
+          "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/",
+          "description": "<p>This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution.</p>\n<p>The post <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">Put the right intelligence in the right place</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Fri, 04 Dec 2026 23:33:53 +0000",
           "source": "www.therobotreport.com",
           "type": "rss",
-          "relevanceScore": 10,
-          "category": "product"
+          "relevanceScore": 8,
+          "category": "industry"
         },
         {
-          "title": "Proception takes hands-first approach with Pro-1 robot",
-          "link": "https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/",
-          "description": "<p>Proception's $65,000 Pro-1 research robot combines tendon-driven dexterous hands, tactile sensing, and human demonstration data to advance bimanual manipulation.</p>\n<p>The post <a href=\"https://www.therobotreport.com/proception-takes-hands-first-approach-with-pro-1-robot/\">Proception takes hands-first approach with Pro-1 robot</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
-          "pubDate": "Tue, 01 Dec 2026 17:08:29 +0000",
-          "source": "www.therobotreport.com",
+          "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+          "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/",
+          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose performance. Get the details.",
+          "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
+          "source": "blog.google",
           "type": "rss",
-          "relevanceScore": 6,
-          "category": "funding"
+          "relevanceScore": 5,
+          "category": "industry"
+        },
+        {
+          "title": "Join Google and Kaggle’s new AI Evaluation Intensive",
+          "link": "https://blog.google/innovation-and-ai/technology/developers-tools/kaggle-ai-evaluation-intensive-course-january-2027/",
+          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Kaggle_Technical-Overlay_Benchm.max-600x600.format-webp.webp\">Google is launching a new 5-Day AI Evaluation Intensive course with Kaggle, and registration is now open.",
+          "pubDate": "Mon, 07 Dec 2026 18:00:00 +0000",
+          "source": "blog.google",
+          "type": "rss",
+          "relevanceScore": 5,
+          "category": "product"
         },
         {
           "title": "NVIDIA's CEO Projects $1 Trillion in AI Chip Sales as New Computing Era Begins",
@@ -90,44 +90,64 @@
           "category": "funding"
         },
         {
-          "title": "We're rolling out a new model training control for Search Services History.",
-          "link": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
-          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-600x600.format-webp.webp\">Manage your Google data with a new setting that lets you opt out of AI training while keeping your Search, Maps, and Shopping history. Update yours.",
-          "pubDate": "Mon, 30 Nov 2026 15:00:00 +0000",
+          "title": "How to choose the right perception for mobile robots",
+          "link": "https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/",
+          "description": "<p>Orbbec's VP of Engineering shares where 3D lidar, a depth camera, or a combination can offer the greatest practical value for mobile robots.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-to-choose-the-right-perception-for-mobile-robots/\">How to choose the right perception for mobile robots</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Sat, 05 Dec 2026 16:01:05 +0000",
+          "source": "www.therobotreport.com",
+          "type": "rss",
+          "relevanceScore": 3,
+          "category": "industry"
+        },
+        {
+          "title": "Inbolt 3D vision runs on Universal Robots’ Gen 7 controller",
+          "link": "https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/",
+          "description": "<p>UR customers can use Inbolt's technology for tasks ranging from screwdriving and machine tending to rack loading and depalletizing. </p>\n<p>The post <a href=\"https://www.therobotreport.com/inbolt-3d-vision-runs-on-universal-robots-gen-7-controller/\">Inbolt 3D vision runs on Universal Robots’ Gen 7 controller</a> appeared first on <a href=\"https://www.therobotreport.com\">The Robot Report</a>.</p>\n",
+          "pubDate": "Fri, 04 Dec 2026 19:25:21 +0000",
+          "source": "www.therobotreport.com",
+          "type": "rss",
+          "relevanceScore": 3,
+          "category": "industry"
+        },
+        {
+          "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+          "link": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+          "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp\">Create and edit images in Google Search with Nano Banana 3. Enjoy precise step-by-step editing and transparent backgrounds. See what's new.",
+          "pubDate": "Tue, 08 Dec 2026 17:00:00 +0000",
           "source": "blog.google",
           "type": "rss",
-          "relevanceScore": 4,
+          "relevanceScore": 3,
           "category": "product"
         }
       ],
       "draftContent": {
         "type": "free",
         "edition": 1,
-        "date": "2026-12-02",
-        "subject": "La settimana in robotica — Edizione #1",
-        "preheader": "3 nuovi round di funding, trend AI e opportunità di investimento",
+        "date": "2026-12-08",
+        "subject": "🤖 Weekly Robotics: 💰 Nuovi investimenti",
+        "preheader": "2 nuovi round di funding, trend AI e opportunità di investimento",
         "headline": {
-          "title": "Top 10 robotics stories of November 2026",
-          "description": "<p>This month, acquisitions, large public offerings, a new humanoid developments grabbed our readers attention. </p>\n<p>The post <a href=\"https://www.therobotreport.com/top-10-robotics-stories-of-november-2026/\">Top 10 robotics stories of November 2026</a> appeared first on <a href=\"https://www.ther..."
+          "title": "AMD acquires robotics simulation developer Robotec.ai",
+          "description": "<p>The deal comes three weeks after AMD bought Fei-Fei Li’s World Labs for about $8.2 billion.</p>\n<p>The post <a href=\"https://www.therobotreport.com/amd-acquires-robotics-simulation-developer-robotec-ai/\">AMD acquires robotics simulation developer Robotec.ai</a> appeared first on <a href=\"https://..."
         },
         "news": [
           {
-            "title": "MassRobotics, AWS, NVIDIA seeking physical AI startups",
-            "description": "<p>The third Physical AI Fellowship will help robotics startups accelerate development and commercialization through hands-on engineering support, expert mentorship, and up to $200,000 in AWS credits.</p>\n<p>The post <a href=\"https://www.therobotrepo...",
-            "category": "funding",
-            "link": "https://www.therobotreport.com/massrobotics-aws-nvidia-seeking-physical-ai-startups/"
-          },
-          {
-            "title": "How Generative Bionics built a humanoid robot in six months",
-            "description": "<p>Generative Bionics is building humanoid robots that combine human biomechanics, physical AI, and industrial speed.</p>\n<p>The post <a href=\"https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/\">How Generative...",
+            "title": "Inside Motional’s road to driverless robotaxis with Uber",
+            "description": "<p>Motional CEO Laura Major explains why the company paused commercial deployments, reworked its autonomous driving software, and returned to the Strip without safety drivers.</p>\n<p>The post <a href=\"https://www.therobotreport.com/inside-motionals-r...",
             "category": "industry",
-            "link": "https://www.therobotreport.com/how-generative-bionics-built-a-humanoid-robot-in-six-months/"
+            "link": "https://www.therobotreport.com/inside-motionals-road-to-driverless-robotaxis-with-uber/"
           },
           {
-            "title": "China imposes export controls on robotics",
-            "description": "<p>China's new export controls on certain robots, components, software, and enabling technologies could disrupt global supply chains and complicate international robotics relations.</p>\n<p>The post <a href=\"https://www.therobotreport.com/china-impose...",
-            "category": "product",
-            "link": "https://www.therobotreport.com/china-imposes-export-controls-on-robotics/"
+            "title": "Put the right intelligence in the right place",
+            "description": "<p>This week's guest, Nagesh Puppala, is GM of Physical AI &#038; Robotics at Intel Corporation, where he leads strategy and execution.</p>\n<p>The post <a href=\"https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/\">Put the ri...",
+            "category": "industry",
+            "link": "https://www.therobotreport.com/put-the-right-intelligence-in-the-right-place/"
+          },
+          {
+            "title": "See what worked in 2026 before you plan 2027, with Ask Advisor in Google Analytics.",
+            "description": "<img src=\"https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Trends_and_Holiday_Google_Analy.max-600x600.format-webp.webp\">Review your 2026 results with Ask Advisor in Google Analytics. Use conversational Gemini insights to diagnose perf...",
+            "category": "industry",
+            "link": "https://blog.google/products/marketingplatform/analytics/end-of-year-analytics/"
           }
         ],
         "stat": {
